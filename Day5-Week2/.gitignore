@@ -1,0 +1,15 @@
+.env
+**/.env
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+**/.pytest_cache/
+.git/
+**/.git/
+.coverage
+htmlcov/
+*.zip
+Day5_Task4_Integration_Demo/
+Day5_Task4_Integration_Demo_ExtraBackup/

@@ -1,0 +1,19 @@
+TASK 2 - PERFORMANCE TEST RESULTS
+
+Table: performance_orders
+Records: 200000
+Search condition: customer_id = 777
+
+BEFORE INDEX:
+Scan Type: Sequential Scan
+Execution Time: 17.317 ms
+
+AFTER INDEX:
+Index: idx_performance_orders_customer_id
+Scan Type: Bitmap Index Scan
+Execution Time: 0.424 ms
+
+Conclusion:
+Creating an index on customer_id significantly improved
+query performance. Execution time decreased from
+17.317 ms to 0.424 ms (approximately 97.55% faster).

@@ -1,0 +1,85 @@
+TASK 2 - DATABASE CONSTRAINT TEST RESULTS
+
+1. NOT NULL constraint
+
+Test:
+Inserted NULL into customer_email.
+
+Result: FAILED AS EXPECTED
+
+Error:
+null value in column "customer_email" of relation
+"constraint_orders" violates not-null constraint
+
+SQL State: 23502
+
+2. UNIQUE constraint
+
+Test:
+Inserted duplicate order_number: ORD001.
+
+Result: FAILED AS EXPECTED
+
+Error:
+duplicate key value violates unique constraint
+"constraint_orders_order_number_key"
+
+SQL State: 23505
+Detail:
+Key (order_number)=(ORD001) already exists.
+
+3. CHECK constraint
+
+Test:
+Inserted negative amount: -500.
+
+Result: FAILED AS EXPECTED
+
+Error:
+new row for relation "constraint_orders" violates
+check constraint "constraint_orders_amount_check"
+
+SQL State: 23514
+
+4. FOREIGN KEY constraint
+
+Test:
+Inserted unknown customer_id: 999.
+
+Result: FAILED AS EXPECTED
+
+Error:
+insert or update on table "constraint_orders" violates
+foreign key constraint "constraint_orders_customer_id_fkey"
+
+SQL State: 23503
+
+Detail:
+Key (customer_id)=(999) is not present in table
+"constraint_customers".
+
+5. Valid records
+
+Two valid orders inserted successfully.
+
+Order 6: ORD004, Arun, amount 700
+Order 7: ORD005, Priya, amount 850
+
+Result: INSERT 0 2
+All valid records accepted successfully.
+
+6. SQL Injection Protection Test
+
+Normal input:
+Customer ID: 1
+Result: 3 orders returned successfully.
+
+Malicious input:
+1 OR 1=1
+
+Result: Empty list []
+Rows returned: 0
+
+Conclusion:
+Parameterized SQL successfully prevents SQL injection.
+The input is treated as data rather than executable SQL.

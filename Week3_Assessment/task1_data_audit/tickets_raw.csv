@@ -1,0 +1,47 @@
+ticket_id,text,category
+1,Export to Excel button does nothing when I click it,TECHNICAL
+2,Search feature returns no results even for existing items,technical
+3,I need to merge two accounts created with different emails,Account
+4,"I WAS CHARGED TWICE FOR MY MONTHLY SUBSCRIPTION, PLEASE REFUND THE EXTRA PAYMENT",billing
+5,"i was charged twice for my monthly subscription, please refund the extra payment",billing
+6,Need help with my receipt,
+7,Transfer ownership of the workspace to my colleague,account
+8,I see an error message saying connection refused when saving,Technical
+9,My payment failed but the money was deducted from my card,billing
+10,I WANT TO DELETE MY ACCOUNT AND ALL MY PERSONAL DATA,Account
+11,,Technical
+12,I forgot my password and the reset email never arrives,Account
+13,"Someone else logged in to my account, how do I secure it",Account
+14,Please explain the extra tax charge on my latest invoice,Billing
+15,the app crashes every time i open the reports page  ,TECHNICAL
+16,The price on my invoice is higher than the quoted price,billing
+17,notifications are not showing on my android phone,Technical
+18,The page shows a blank white screen in Chrome browser,Technical
+19,please change the email address linked to my account,account
+20,UPDATE THE COMPANY NAME ON MY ACCOUNT PROFILE,Account
+21,WHY WAS MY CREDIT CARD CHARGED AFTER I CANCELLED THE PLAN,Billing
+22,Two factor authentication code is not accepted on login,Account
+23,THE MOBILE APP FREEZES ON THE SPLASH SCREEN AFTER THE UPDATE,technical
+24,How do I add a new team member to my account,account
+25,i get a 500 error when i upload a file larger than 10 mb,Technical
+26,I NEED TO UPDATE THE PAYMENT METHOD ON MY BILLING PROFILE,BILLING
+27,Can I get a copy of my invoice for March for tax filing,billing
+28,Please upgrade my account to the admin role,Account
+29,please change the email address linked to my account,Account
+30,The dashboard is loading very slowly since this morning,
+31,auto renewal charged me without any reminder email,BILLING
+32,The software installer fails at ninety percent,TECHNICAL
+33,The dashboard is loading very slowly since this morning,technical
+34,How do I change from monthly billing to annual billing,Billing
+35,API requests return timeout errors from our server,Technical
+36,the app crashes every time i open the reports page,Technical
+37,THE DISCOUNT CODE WAS NOT APPLIED TO MY BILL,Billing
+38,I cannot change my username in profile settings,Account
+39,refund has not reached my bank account after ten days,billing
+40,I want a GST invoice with our company tax number,BILLING
+41,,Billing
+42,My account is locked after too many login attempts,Account
+43,My invoice shows the wrong amount for last month,BILLING
+44,sync between the desktop app and the web version is broken,Technical
+45,My account is locked after too many login attempts,
+46,Video call keeps lagging and audio cuts out,technical

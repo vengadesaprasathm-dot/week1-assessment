@@ -1,0 +1,39 @@
+ticket_id,text,category,cluster
+1,export to excel button does nothing when i click it,Technical,0
+2,search feature returns no results even for existing items,Technical,0
+3,i need to merge two accounts created with different emails,Account,0
+4,"i was charged twice for my monthly subscription, please refund the extra payment",Billing,0
+7,transfer ownership of the workspace to my colleague,Account,0
+8,i see an error message saying connection refused when saving,Technical,0
+9,my payment failed but the money was deducted from my card,Billing,0
+10,i want to delete my account and all my personal data,Account,1
+12,i forgot my password and the reset email never arrives,Account,0
+13,"someone else logged in to my account, how do i secure it",Account,1
+14,please explain the extra tax charge on my latest invoice,Billing,2
+15,the app crashes every time i open the reports page,Technical,0
+16,the price on my invoice is higher than the quoted price,Billing,2
+17,notifications are not showing on my android phone,Technical,0
+18,the page shows a blank white screen in chrome browser,Technical,0
+19,please change the email address linked to my account,Account,1
+20,update the company name on my account profile,Account,1
+21,why was my credit card charged after i cancelled the plan,Billing,0
+22,two factor authentication code is not accepted on login,Account,0
+23,the mobile app freezes on the splash screen after the update,Technical,0
+24,how do i add a new team member to my account,Account,1
+25,i get a 500 error when i upload a file larger than 10 mb,Technical,0
+26,i need to update the payment method on my billing profile,Billing,0
+27,can i get a copy of my invoice for march for tax filing,Billing,2
+28,please upgrade my account to the admin role,Account,1
+31,auto renewal charged me without any reminder email,Billing,0
+32,the software installer fails at ninety percent,Technical,0
+33,the dashboard is loading very slowly since this morning,Technical,0
+34,how do i change from monthly billing to annual billing,Billing,0
+35,api requests return timeout errors from our server,Technical,0
+37,the discount code was not applied to my bill,Billing,0
+38,i cannot change my username in profile settings,Account,0
+39,refund has not reached my bank account after ten days,Billing,1
+40,i want a gst invoice with our company tax number,Billing,1
+42,my account is locked after too many login attempts,Account,1
+43,my invoice shows the wrong amount for last month,Billing,2
+44,sync between the desktop app and the web version is broken,Technical,0
+46,video call keeps lagging and audio cuts out,Technical,0

@@ -1,0 +1,36 @@
+{
+ "before": {
+  "rows": 46,
+  "missing_text": 2,
+  "missing_category": 3,
+  "rows_with_any_missing": 5,
+  "duplicate_rows_exact": 0,
+  "duplicate_rows_after_normalising_case/space": 5,
+  "category_variants_raw": [
+   "Account",
+   "BILLING",
+   "Billing",
+   "TECHNICAL",
+   "Technical",
+   "account",
+   "billing",
+   "technical"
+  ]
+ },
+ "results": {
+  "Baseline": {
+   "accuracy": 0.25,
+   "macro_f1": 0.133,
+   "cv_accuracy": 0.264,
+   "cv_macro_f1": 0.139
+  },
+  "TF-IDF + LogReg": {
+   "accuracy": 1.0,
+   "macro_f1": 1.0,
+   "cv_accuracy": 0.789,
+   "cv_macro_f1": 0.779
+  }
+ },
+ "purity": 0.631578947368421,
+ "ari": 0.16666666666666666
+}

@@ -1,0 +1,39 @@
+ticket_id,text,category
+1,export to excel button does nothing when i click it,Technical
+2,search feature returns no results even for existing items,Technical
+3,i need to merge two accounts created with different emails,Account
+4,"i was charged twice for my monthly subscription, please refund the extra payment",Billing
+7,transfer ownership of the workspace to my colleague,Account
+8,i see an error message saying connection refused when saving,Technical
+9,my payment failed but the money was deducted from my card,Billing
+10,i want to delete my account and all my personal data,Account
+12,i forgot my password and the reset email never arrives,Account
+13,"someone else logged in to my account, how do i secure it",Account
+14,please explain the extra tax charge on my latest invoice,Billing
+15,the app crashes every time i open the reports page,Technical
+16,the price on my invoice is higher than the quoted price,Billing
+17,notifications are not showing on my android phone,Technical
+18,the page shows a blank white screen in chrome browser,Technical
+19,please change the email address linked to my account,Account
+20,update the company name on my account profile,Account
+21,why was my credit card charged after i cancelled the plan,Billing
+22,two factor authentication code is not accepted on login,Account
+23,the mobile app freezes on the splash screen after the update,Technical
+24,how do i add a new team member to my account,Account
+25,i get a 500 error when i upload a file larger than 10 mb,Technical
+26,i need to update the payment method on my billing profile,Billing
+27,can i get a copy of my invoice for march for tax filing,Billing
+28,please upgrade my account to the admin role,Account
+31,auto renewal charged me without any reminder email,Billing
+32,the software installer fails at ninety percent,Technical
+33,the dashboard is loading very slowly since this morning,Technical
+34,how do i change from monthly billing to annual billing,Billing
+35,api requests return timeout errors from our server,Technical
+37,the discount code was not applied to my bill,Billing
+38,i cannot change my username in profile settings,Account
+39,refund has not reached my bank account after ten days,Billing
+40,i want a gst invoice with our company tax number,Billing
+42,my account is locked after too many login attempts,Account
+43,my invoice shows the wrong amount for last month,Billing
+44,sync between the desktop app and the web version is broken,Technical
+46,video call keeps lagging and audio cuts out,Technical

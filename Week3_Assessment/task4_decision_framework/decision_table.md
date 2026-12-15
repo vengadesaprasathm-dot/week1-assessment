@@ -1,0 +1,17 @@
+# Task 4 - Solution Decision Framework
+
+Template: **Input type + Output type + Constraints (latency, cost, explainability) -> Tool choice**
+
+| # | Problem | Input type | Output type | Latency | Cost | Explainability | **Tool choice** | Human must review? | Where AI should NOT be used |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | GST calculation on invoices | Structured numbers (amount, GST rate, HSN code, state) | One exact number | < 1 s, real time | Near zero | Full: tax authority can audit every rupee | **Plain code / rules engine** (amount x rate, CGST/SGST/IGST logic). Optional: AI only to *extract* fields from scanned invoices | Yes - on the AI-extracted fields and on exceptions or unusual rates before filing returns | **The calculation itself.** An LLM can be wrong by a digit and cannot be audited; a formula is always right |
+| 2 | Current leave balance of an employee | Employee ID + live HR database record | One exact number | Real time | Near zero | Full (show the leave ledger) | **Database query / HR system API.** A chatbot may only *call* this API and repeat the value | Only for disputes (HR checks the ledger) | **Retrieving or "remembering" the balance.** A model has no live data and will guess; the balance must come from the system of record |
+| 3 | Ranking resumes for a role | Unstructured text (CVs) + job description | Ranked shortlist with scores | Batch, minutes is fine | Low-medium | High: fairness and legal exposure, must show why a candidate ranked high | **Embeddings / semantic matching + explicit must-have rules** (skills, experience). LLM may summarise matches | **Yes, always** - recruiter reviews the shortlist and every rejection | **Making the final hire/reject decision**, or using gender, age, name, photo, college tier as signals. Audit for bias regularly |
+| 4 | Answering questions from a 60-page contract | Long unstructured document (~40k tokens) + a natural-language question | Free-text answer with clause citation | A few seconds (< 8 s) | Cents per question | High: must point to the exact clause | **RAG** - chunk, embed, retrieve top clauses, LLM answers only from them and cites | **Yes for high-stakes use** - legal reviews answers before anyone signs, pays a penalty or terminates | **Giving final legal advice, or answering without retrieved text** (the model's general knowledge may describe a different contract) |
+| 5 | Forecasting next month's sales | Numeric time series (history, seasonality, promotions, holidays) | A number with a confidence range | Batch (overnight is fine) | Low | Medium-high: managers want to know drivers (trend, season) | **Classical statistical / ML forecasting** (ETS, ARIMA, gradient boosting) with a naive baseline to beat. LLM only to write the commentary | Yes - sales/finance lead reviews and can override with known events (new deal, stock-out) | **Asking an LLM to "predict the number".** It does not compute over your data; it produces a plausible-sounding figure |
+
+## Summary rule of thumb
+- **Exact answer exists in a database or formula -> use code, not AI** (rows 1, 2).
+- **Messy text, many wordings, no single right answer -> AI helps** (rows 3, 4), but keep a human in the loop where people or money are affected.
+- **Numbers over time -> forecasting models, not language models** (row 5).
+- **Human review is mandatory** wherever a mistake affects a person's job (3), a legal/financial commitment (4, 1) or a company plan (5).

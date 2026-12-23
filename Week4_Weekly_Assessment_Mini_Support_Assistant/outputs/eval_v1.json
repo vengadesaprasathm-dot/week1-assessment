@@ -1,0 +1,83 @@
+{
+  "version": "v1",
+  "correct": 11,
+  "total": 12,
+  "accuracy": 0.9167,
+  "mode": [
+    "offline"
+  ],
+  "results": [
+    {
+      "ticket": "I was charged twice for my monthly subscription.",
+      "expected": "Billing",
+      "predicted": "Billing",
+      "correct": true
+    },
+    {
+      "ticket": "Please explain the tax amount on invoice INV-204.",
+      "expected": "Billing",
+      "predicted": "Billing",
+      "correct": true
+    },
+    {
+      "ticket": "I want to upgrade from Basic to Premium.",
+      "expected": "Billing",
+      "predicted": "Technical",
+      "correct": false
+    },
+    {
+      "ticket": "My card payment failed but money was deducted.",
+      "expected": "Billing",
+      "predicted": "Billing",
+      "correct": true
+    },
+    {
+      "ticket": "The renewal price is different from the quote.",
+      "expected": "Billing",
+      "predicted": "Billing",
+      "correct": true
+    },
+    {
+      "ticket": "Please cancel my subscription and refund the last charge.",
+      "expected": "Billing",
+      "predicted": "Billing",
+      "correct": true
+    },
+    {
+      "ticket": "The app crashes when I export a CSV report.",
+      "expected": "Technical",
+      "predicted": "Technical",
+      "correct": true
+    },
+    {
+      "ticket": "The dashboard is loading very slowly today.",
+      "expected": "Technical",
+      "predicted": "Technical",
+      "correct": true
+    },
+    {
+      "ticket": "The API returns a 500 error for valid requests.",
+      "expected": "Technical",
+      "predicted": "Technical",
+      "correct": true
+    },
+    {
+      "ticket": "The Slack integration stopped syncing messages.",
+      "expected": "Technical",
+      "predicted": "Technical",
+      "correct": true
+    },
+    {
+      "ticket": "I cannot reset my password.",
+      "expected": "Account",
+      "predicted": "Account",
+      "correct": true
+    },
+    {
+      "ticket": "Please add a new team member and change my profile email.",
+      "expected": "Account",
+      "predicted": "Account",
+      "correct": true
+    }
+  ]
+}

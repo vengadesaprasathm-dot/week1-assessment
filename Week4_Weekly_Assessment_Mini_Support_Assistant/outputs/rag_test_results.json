@@ -1,0 +1,116 @@
+{
+  "answerable": [
+    {
+      "question": "What are the default business hours?",
+      "answer": "1. Business hours and availability The standard SupportDesk Pro support team's business hours are Monday to Friday, 9:00 AM to 6:00 PM IST. The support team is closed on weekends and public holidays. Customers can still create tickets at any time through the web portal. Tickets created outside business hours enter the queue and are reviewed on the next business day.",
+      "sources": [
+        2,
+        4,
+        6
+      ],
+      "mode": "offline",
+      "retrieved_chunks": 3
+    },
+    {
+      "question": "How can an agent reset a customer's password?",
+      "answer": "2. Customer account administration An administrator can reset a customer's password from Admin Console > Customers. Select the customer record and choose Send password reset link. The system emails a one-time reset link to the customer's registered email address. To change a customer's profile email, open Admin Console > Customers, select the customer, edit the Email field, and save. The customer must verify the new email address before it becomes the primary contact.",
+      "sources": [
+        3,
+        7,
+        11
+      ],
+      "mode": "offline",
+      "retrieved_chunks": 3
+    },
+    {
+      "question": "What is the maximum attachment size?",
+      "answer": "3. Attachments and file handling SupportDesk Pro accepts PDF, PNG, JPG, CSV, and TXT attachments. The maximum size is 25 MB per attachment. Files larger than 25 MB must be placed in an approved company file-sharing service and linked in the ticket. Executable files are not accepted.",
+      "sources": [
+        1,
+        2,
+        4
+      ],
+      "mode": "offline",
+      "retrieved_chunks": 3
+    },
+    {
+      "question": "Which export formats are supported?",
+      "answer": "4. Reports and exports Ticket reports can be exported in CSV and PDF formats. Open Analytics > Reports, select a report, set the date range, and choose Export CSV or Export PDF. Exports include only records the signed-in user is permitted to view. A report export may take several minutes for large date ranges.",
+      "sources": [
+        2,
+        4,
+        5
+      ],
+      "mode": "offline",
+      "retrieved_chunks": 3
+    },
+    {
+      "question": "How long are deleted tickets kept in the recycle bin?",
+      "answer": "5. Ticket retention Deleted tickets are moved to the recycle bin and are retained for 30 days. An administrator can restore a deleted ticket during that period. After 30 days, tickets are permanently removed from the recycle bin. The manual does not specify a separate backup retention period.",
+      "sources": [
+        2,
+        4,
+        6
+      ],
+      "mode": "offline",
+      "retrieved_chunks": 3
+    },
+    {
+      "question": "How do I enable two-factor authentication?",
+      "answer": "6. Account security Users can enable two-factor authentication by opening Profile > Security and turning on Two-factor authentication. Follow the on-screen instructions to register an authenticator application. Administrators should encourage all users to enable two-factor authentication. Password reset links are single-use and expire after 60 minutes.",
+      "sources": [
+        1,
+        7,
+        10
+      ],
+      "mode": "offline",
+      "retrieved_chunks": 3
+    }
+  ],
+  "unanswerable": [
+    {
+      "question": "Does SupportDesk Pro have a native Android app?",
+      "answer": "I don't know.",
+      "sources": [
+        1,
+        2,
+        4
+      ],
+      "mode": "offline",
+      "retrieved_chunks": 3
+    },
+    {
+      "question": "What is the annual enterprise contract price?",
+      "answer": "I don't know.",
+      "sources": [
+        1,
+        2,
+        4
+      ],
+      "mode": "offline",
+      "retrieved_chunks": 3
+    },
+    {
+      "question": "Which country hosts the company's production database?",
+      "answer": "I don't know.",
+      "sources": [
+        2,
+        3,
+        4
+      ],
+      "mode": "offline",
+      "retrieved_chunks": 3
+    },
+    {
+      "question": "Can the product automatically translate tickets into Japanese?",
+      "answer": "I don't know.",
+      "sources": [
+        2,
+        6,
+        9
+      ],
+      "mode": "offline",
+      "retrieved_chunks": 3
+    }
+  ]
+}

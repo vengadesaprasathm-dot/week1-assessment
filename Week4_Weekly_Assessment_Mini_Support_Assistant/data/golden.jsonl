@@ -1,0 +1,12 @@
+{"ticket": "I was charged twice for my monthly subscription.", "category": "Billing"}
+{"ticket": "Please explain the tax amount on invoice INV-204.", "category": "Billing"}
+{"ticket": "I want to upgrade from Basic to Premium.", "category": "Billing"}
+{"ticket": "My card payment failed but money was deducted.", "category": "Billing"}
+{"ticket": "The renewal price is different from the quote.", "category": "Billing"}
+{"ticket": "Please cancel my subscription and refund the last charge.", "category": "Billing"}
+{"ticket": "The app crashes when I export a CSV report.", "category": "Technical"}
+{"ticket": "The dashboard is loading very slowly today.", "category": "Technical"}
+{"ticket": "The API returns a 500 error for valid requests.", "category": "Technical"}
+{"ticket": "The Slack integration stopped syncing messages.", "category": "Technical"}
+{"ticket": "I cannot reset my password.", "category": "Account"}
+{"ticket": "Please add a new team member and change my profile email.", "category": "Account"}

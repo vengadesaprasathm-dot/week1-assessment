@@ -1,0 +1,47 @@
+﻿[
+    {
+        "Test":  "Health",
+        "Method":  "GET",
+        "Endpoint":  "/health",
+        "StatusCode":  200,
+        "Passed":  true,
+        "Request":  "(no request body)",
+        "Response":  "{\r\n    \"status\":  \"ok\"\r\n}"
+    },
+    {
+        "Test":  "Ask",
+        "Method":  "POST",
+        "Endpoint":  "/ask",
+        "StatusCode":  200,
+        "Passed":  true,
+        "Request":  "{\r\n    \"question\":  \"What are the office working hours?\"\r\n}",
+        "Response":  "{\r\n    \"answer\":  \"I don\\u0027t know.\",\r\n    \"sources\":  [\r\n                    2,\r\n                    4,\r\n                    6\r\n                ],\r\n    \"mode\":  \"offline\",\r\n    \"retrieved_chunks\":  3\r\n}"
+    },
+    {
+        "Test":  "Classify",
+        "Method":  "POST",
+        "Endpoint":  "/classify",
+        "StatusCode":  200,
+        "Passed":  true,
+        "Request":  "{\r\n    \"version\":  \"v1\",\r\n    \"ticket\":  \"I was charged twice for my monthly subscription. Please refund the duplicate payment.\"\r\n}",
+        "Response":  "{\r\n    \"category\":  \"Billing\",\r\n    \"mode\":  \"offline\",\r\n    \"version\":  \"v1\"\r\n}"
+    },
+    {
+        "Test":  "Extract",
+        "Method":  "POST",
+        "Endpoint":  "/extract",
+        "StatusCode":  200,
+        "Passed":  true,
+        "Request":  "{\r\n    \"question\":  \"Extract the customer name, invoice number, invoice date, and total amount from: Invoice INV-204 from Sri Traders dated 12 March 2026 for Rs. 45,000.\"\r\n}",
+        "Response":  "{\r\n    \"success\":  true,\r\n    \"attempts\":  1,\r\n    \"data\":  {\r\n                 \"customer_name\":  \"Unknown\",\r\n                 \"product\":  \"SupportDesk Pro\",\r\n                 \"issue_type\":  \"billing\",\r\n                 \"urgency\":  3,\r\n                 \"summary\":  \"Extract the customer name, invoice number, invoice date, and total amount from: Invoice INV-204 from Sri Traders dated 12 March 2026 for Rs. 45,000.\"\r\n             },\r\n    \"mode\":  \"offline\"\r\n}"
+    },
+    {
+        "Test":  "Chat",
+        "Method":  "POST",
+        "Endpoint":  "/chat",
+        "StatusCode":  200,
+        "Passed":  true,
+        "Request":  "{\r\n    \"message\":  \"Hello, I need help with my support request.\",\r\n    \"session_id\":  \"evidence-session-001\"\r\n}",
+        "Response":  "{\r\n    \"answer\":  \"I don\\u0027t know.\",\r\n    \"tool_calls\":  [\r\n\r\n                   ],\r\n    \"sources\":  [\r\n                    1,\r\n                    10,\r\n                    13\r\n                ],\r\n    \"mode\":  \"offline\"\r\n}"
+    }
+]

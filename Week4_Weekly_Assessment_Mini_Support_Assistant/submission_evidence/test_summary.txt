@@ -1,0 +1,10 @@
+﻿Mini Support Assistant API - Test Summary
+Date: 2026-12-23 16:22:08
+Base URL: http://127.0.0.1:8000
+Passed: 5 / 5
+
+Health: GET /health -> HTTP 200 (PASS)
+Ask: POST /ask -> HTTP 200 (PASS)
+Classify: POST /classify -> HTTP 200 (PASS)
+Extract: POST /extract -> HTTP 200 (PASS)
+Chat: POST /chat -> HTTP 200 (PASS)

@@ -1,0 +1,34 @@
+{
+  "answerable": [
+    {
+      "question": "What are the default business hours?",
+      "expected": "Monday to Friday, 9:00 AM to 6:00 PM IST."
+    },
+    {
+      "question": "How can an agent reset a customer's password?",
+      "expected": "Use Admin Console > Customers, select the customer, choose Send password reset link."
+    },
+    {
+      "question": "What is the maximum attachment size?",
+      "expected": "25 MB per attachment."
+    },
+    {
+      "question": "Which export formats are supported?",
+      "expected": "CSV and PDF."
+    },
+    {
+      "question": "How long are deleted tickets kept in the recycle bin?",
+      "expected": "30 days."
+    },
+    {
+      "question": "How do I enable two-factor authentication?",
+      "expected": "Open Profile > Security and turn on Two-factor authentication."
+    }
+  ],
+  "unanswerable": [
+    "Does SupportDesk Pro have a native Android app?",
+    "What is the annual enterprise contract price?",
+    "Which country hosts the company's production database?",
+    "Can the product automatically translate tickets into Japanese?"
+  ]
+}
